@@ -1,0 +1,372 @@
+/*Header */
+body{
+    background: #000;
+}
+
+body, html{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background: #00F0FF;
+    color: #fff;
+    padding: 10px;
+    height: 40px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.logo{
+    width: 35px;
+    height: 30px;
+    margin-top: -5px;
+}
+
+.Logo-text{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+    margin-left: 10px;
+    margin-top: -4px;
+}
+
+.Menu-bar{
+    margin-left: auto;
+    margin-top: -2px;
+    font-size: 18px;
+    font-weight: bold;
+    padding-right: 100px;
+}
+
+.Menu-bar a{
+    text-decoration: none;
+    color: #fff;
+    margin-left: 20px;
+
+}
+
+.Menu-bar a:hover{
+    color: #1c1795;
+    transition: 0.3s;
+}
+/* Need Change depend on which one is on */
+#About{
+    color: #FF5EAD;
+}
+
+/*Header End */
+/* Home Page Content */
+
+.content{
+    margin-top: 70px;
+}
+
+.Introduction{
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 25px 50px 0;
+}
+
+.Introduction h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.Introduction p{
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/* Left Section */
+/* Main content */
+.Main-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 20px 50px 0;
+    box-sizing: border-box;
+    color: #fff;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Button Section */
+
+.tab-btn {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: 2px solid #00F0FF;
+    background: black;
+    color: #00F0FF;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    line-height: 1;
+
+    margin: 20px 10px 30px 0;
+
+
+    box-shadow:
+        0 0 12px rgba(0, 240, 255, 0.55),          /* cyan glow near */
+        0 0 24px rgba(0, 240, 255, 0.55);          /* cyan glow far */
+
+    transition: 
+        background-color 0.2s ease,
+        transform 0.1s ease,
+        box-shadow 0.2s ease;
+    
+}
+
+.tab-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 14px  #00F0FF,
+    0 0 30px  #00F0FF;
+}
+
+.tab-btn.active {
+  border-color: #FF5EAD;
+  color: #FFFFFF;
+  text-shadow: 0 0 10px #FF5EAD;
+
+  box-shadow:
+    0 0 12px #FF5EAD, /* pink glow near */
+    0 0 24px #FF5EAD; /* pink glow far */
+}
+
+.tab-btn:active {
+  transform: translateY(0);
+  box-shadow:
+    0 0 10px rgba(0, 240, 255, 0.55),
+    0 0 18px rgba(0, 240, 255, 0.55);
+}
+
+.tab-btn:focus {
+  outline: none; /* removes default blue outline */
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.15), /* light outer ring */
+    0 0 0 2px rgba(255, 255, 255, 0.05) inset,
+    0 0 16px currentColor,               /* glow uses current text color */
+    0 0 34px currentColor;
+}
+
+.tab-content {
+    border: #00F0FF 2px solid;
+    border-radius: 20px;
+    padding-left: 15px;
+}
+
+.tab-content h3 {
+    margin-top: 15px;
+
+    color: #0095FF;
+}
+
+.funfact{
+    border: #FF5EAD 2px solid;
+    border-radius: 20px;
+    margin-top: 30px;
+
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.funfact h2{
+    color: #FF5EAD;
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+.funfact ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.funfact li{
+    padding: 10px 25px;
+    border-top: #FF5EAD 1px solid;
+}
+
+.Right{
+    margin-left: 40px;
+}
+
+@media (max-width: 768px) {
+  .Menu-bar {
+    padding-right: 30px;
+    font-size: 14px;
+  }
+
+  .Menu-bar a {
+    margin-left: 15px;
+  }
+
+  .content {
+    margin-top: 60px;
+  }
+
+  .Introduction {
+    margin: 20px 30px 0;
+  }
+
+  .Introduction h1 {
+    font-size: 28px;
+  }
+
+  .Introduction p {
+    font-size: 16px;
+  }
+
+  .Main-content {
+    flex-direction: column;
+    margin: 20px 30px 0;
+  }
+
+  .Left {
+    margin-bottom: 30px;
+  }
+
+  .Right {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .Right img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+  }
+
+  .tab-content {
+    padding-left: 12px;
+  }
+
+  .tab-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+    margin: 15px 8px 20px 0;
+  }
+}
+
+/* Mobile: 480px and below */
+@media (max-width: 480px) {
+    header {
+        height: auto;
+        padding: 8px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 30px;
+        height: 25px;
+        margin-top: 0;
+    }
+
+    .Logo-text {
+        font-size: 16px;
+        margin-left: 5px;
+    }
+
+    .Menu-bar {
+        width: 100%;
+        padding: 10px 0;
+        margin-left: 0;
+        margin-top: 5px;
+        padding-right: 10px;
+        gap: 8px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        font-size: 12px;
+    }
+
+    .Menu-bar a {
+        margin-left: 8px;
+    }
+
+    .content {
+        margin-top: 100px;
+    }
+
+    .Introduction {
+        margin: 15px 20px 0;
+    }
+
+    .Introduction h1 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .Introduction p {
+        font-size: 14px;
+    }
+
+    .Main-content {
+        flex-direction: column;
+        margin: 15px 20px 0;
+    }
+
+    .Left {
+        margin-bottom: 20px;
+    }
+
+    .Right {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .Right h2 {
+        font-size: 18px;
+        margin: 15px 0;
+    }
+
+    .Right img {
+        width: 100%;
+        height: auto;
+        max-width: 280px;
+    }
+
+    .tab-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+        margin: 10px 5px 15px 0;
+    }
+
+    .tab-content {
+        padding-left: 10px;
+        border-radius: 12px;
+    }
+
+    .tab-content h3 {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .funfact {
+        margin-top: 20px;
+        border-radius: 12px;
+    }
+
+    .funfact h2 {
+        font-size: 16px;
+        padding-left: 15px;
+    }
+
+    .funfact li {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
